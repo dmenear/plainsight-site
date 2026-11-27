@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PlainSight: secret messages, hidden in plain sight</title>
+    <meta
+      name="description"
+      content="A browser extension for hiding secret messages anywhere on the web. Friends with the password see your message; everyone else sees nonsense."
+    />
+    <link rel="icon" href="/assets/favicon.png" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/"><img src="/assets/icon.png" alt="" /> PlainSight</a>
+        <nav>
+          <a href="#styles">Styles</a>
+          <a href="#how">How it works</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero wrap">
+        <h1>Secret messages, hidden <span>in plain sight.</span></h1>
+        <p class="lede">
+          Encrypt a message with a password you share with friends, then post it anywhere: a comment, a forum, a
+          chat. Friends with PlainSight see your message right on the page. Everyone else sees nonsense.
+        </p>
+        <div class="stores">
+          <a class="button primary" href="https://addons.mozilla.org/firefox/addon/plainsight/">Get it for Firefox</a>
+          <span class="button" aria-disabled="true">Chrome <small>coming soon</small></span>
+          <span class="button" aria-disabled="true">Edge <small>coming soon</small></span>
+        </div>
+      </div>
+
+      <section id="styles">
+        <div class="wrap">
+          <h2>Pick your disguise</h2>
+          <p class="section-intro">
+            Every message is encrypted the same way. The style only changes what everyone else sees, so pick whatever
+            blends in best where you're posting.
+          </p>
+
+          <div class="try">
+            <p>
+              <strong>Try it:</strong> install PlainSight, save the password <code>plainsight</code>, and click
+              <em>Decrypt page</em>. The messages below will decrypt. (Styles need PlainSight 2.1 or later.)
+            </p>
+          </div>
+
+          <div class="styles">
+            <div class="card">
+              <h3>Code</h3>
+              <p>The shortest. Looks like a snippet or a link someone pasted.</p>
+              <div class="post">
+                <span class="who">dave_m</span>
+                Found this: <code>PS3{a4CJ9K3nCAkUu4OrTXuMpodRTcd5CO1t7VlPceMfLI4lLfcVTNQBgyE}</code>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Linguistic</h3>
+              <p>Reads like a language nobody quite recognizes. No codes for a moderator to flag.</p>
+              <div class="post">
+                <span class="who">dave_m</span>
+                Qwyxen, garon zello nelfo helhir malber derper? Hamar halzan disnona rinhenkin vonzo nel? Hon kuhonron
+                fa, hin nirpon. Piszaval ven jisme vorsar. Lonmal, do koker nen derlan.
+              </div>
+            </div>
+            <div class="card">
+              <h3>Alien</h3>
+              <p>Glyphs from somewhere else entirely. Compact, and nobody's going to read it.</p>
+              <div class="post">
+                <span class="who">dave_m</span>
+                ʘѪɧѺфҤΔƿэӇƺ ҋϯΛҥҰѭ ҁЎϏ ҪϮɧ Ӊε Ч ӉϪҭЂ ДƎΨҶы γσ
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="wrap">
+          <h2>How it works</h2>
+          <p class="section-intro">No accounts, no servers. Just a password you and your friends agree on.</p>
+          <ol class="steps">
+            <li>
+              <strong>Save a password</strong>
+              <p>Click the PlainSight icon in your toolbar and save a password. Share it with the people who should read your messages.</p>
+            </li>
+            <li>
+              <strong>Encrypt and post</strong>
+              <p>
+                Type a message in the PlainSight panel and press Enter. It's copied to your clipboard, ready to paste
+                anywhere. Or select text in a message box and press <kbd>Alt+Shift+X</kbd> (<kbd>Control+Shift+X</kbd> on Mac).
+              </p>
+            </li>
+            <li>
+              <strong>Read in place</strong>
+              <p>
+                Friends click <em>Decrypt page</em> or press <kbd>Alt+Shift+D</kbd> (<kbd>Control+Shift+D</kbd> on Mac)
+                and messages are revealed right where they were posted.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <div class="wrap">
+          <h2>Private by default</h2>
+          <p class="section-intro">PlainSight runs entirely in your browser.</p>
+          <ul class="checks">
+            <li>Collects nothing and never sends anything anywhere.</li>
+            <li>No access to any site until you use it there.</li>
+            <li>Your password isn't stored, only a key derived from it.</li>
+            <li>Websites can't read the messages PlainSight decrypts on them.</li>
+          </ul>
+          <div class="fine-print">
+            <p>
+              Made for fun and a little mischief, not for secrets that matter. Messages use AES-256-GCM, but anyone
+              with the password can read them all. Keep sensitive stuff out of it.
+              <a href="/privacy/">Read the privacy policy</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 David Menear</span>
+        <a href="/privacy/">Privacy policy</a>
+      </div>
+    </footer>
+  </body>
+</html>
