@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an idea or improvement.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! **Issues are public**, so leave out passwords and private messages.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like PlainSight to do?
+      placeholder: A message style that looks like...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What are you trying to do that's hard or impossible today?
+    validations:
+      required: false
