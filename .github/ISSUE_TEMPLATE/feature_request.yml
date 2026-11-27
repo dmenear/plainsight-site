@@ -10,7 +10,7 @@ body:
     id: idea
     attributes:
       label: What would you like PlainSight to do?
-      placeholder: A message style that looks like...
+      placeholder: An encryption mode that looks like...
     validations:
       required: true
   - type: textarea

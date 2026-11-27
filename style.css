@@ -195,12 +195,12 @@ section h2 {
   color: var(--accent);
 }
 
-/* Styles */
-.try + .styles {
+/* Modes */
+.try + .modes {
   margin-top: 20px;
 }
 
-.styles {
+.modes {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
@@ -373,7 +373,7 @@ footer a {
 }
 
 @media (max-width: 760px) {
-  .styles,
+  .modes,
   .steps,
   .checks {
     grid-template-columns: 1fr;

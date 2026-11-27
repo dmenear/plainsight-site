@@ -58,10 +58,10 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: style
+    id: mode
     attributes:
-      label: Message style
-      description: If the problem involves a message, which style was it?
+      label: Encryption mode
+      description: If the problem involves a message, which mode was it?
       options:
         - Not about a message
         - Tagged
