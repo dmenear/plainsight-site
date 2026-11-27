@@ -67,6 +67,7 @@ body:
         - Tagged
         - Linguistic
         - Alien
+        - Braille
         - Older PS2 or v1 message
   - type: checkboxes
     id: privacy
