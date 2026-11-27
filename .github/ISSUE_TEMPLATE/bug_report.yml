@@ -64,7 +64,7 @@ body:
       description: If the problem involves a message, which style was it?
       options:
         - Not about a message
-        - Code
+        - Tagged
         - Linguistic
         - Alien
         - Older PS2 or v1 message
