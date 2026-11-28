@@ -246,6 +246,21 @@ section h2 {
   color: var(--code);
 }
 
+/* Braille cells render small and faint at body size. */
+.post .braille {
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+/* Decrypted by PlainSight: the extension's host element inherits whatever
+   wraps the encrypted text (code font, enlarged braille), so put every
+   decrypted example back on the same footing. */
+.post .plainsight-message {
+  font: 15px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: normal;
+}
+
 /* Steps */
 .steps {
   display: grid;
@@ -286,6 +301,12 @@ section h2 {
 .steps p {
   margin: 0;
   font-size: 15px;
+  color: var(--muted);
+}
+
+.steps-note {
+  margin: 16px 0 0;
+  font-size: 14px;
   color: var(--muted);
 }
 
