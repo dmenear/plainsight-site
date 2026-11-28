@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PlainSight is uninstalled</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/assets/favicon.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <style>
+      .survey {
+        width: 100%;
+        height: 900px;
+        margin-top: 16px;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/"><img src="/assets/icon.png" alt="" /> PlainSight</a>
+        <nav>
+          <a href="/#modes">Modes</a>
+          <a href="/#how">How it works</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <article class="prose">
+        <h1>PlainSight is uninstalled</h1>
+        <p>Thanks for trying it.<span id="ask" hidden> What made you remove it? A quick answer helps make it better.</span></p>
+        <div id="survey">
+          <p>
+            Something broken? <a href="https://github.com/dmenear/plainsight-site/issues/new/choose">Report a bug</a>.
+            Changed your mind? <a href="/">Get PlainSight again</a>.
+          </p>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 David Menear</span>
+        <a href="/">PlainSight home</a>
+        <a href="https://github.com/dmenear/plainsight-site/issues">Report a bug or request a feature</a>
+        <a href="https://buymeacoffee.com/davidmenear">Donate</a>
+      </div>
+    </footer>
+
+    <script>
+      // The survey is a Google Form. The extension's uninstall link carries no
+      // data; the browser and language are filled in here, from this page.
+      // FORM_URL: the form's embed link (…/viewform?embedded=true).
+      // BROWSER_FIELD / LANGUAGE_FIELD: the entry IDs of those two questions,
+      // from the form's "Get pre-filled link".
+      const FORM_URL =
+        'https://docs.google.com/forms/d/e/1FAIpQLSc15cSvIkYZpUMNq1aSAOjB9AP3JzThMvnDzVBJc3kETZLNVg/viewform?embedded=true&usp=pp_url';
+      const BROWSER_FIELD = 'entry.2043258737';
+      const LANGUAGE_FIELD = 'entry.1895425440';
+
+      if (FORM_URL) {
+        const ua = navigator.userAgent;
+        const browser = /Edg\//.test(ua) ? 'Edge' : /Firefox\//.test(ua) ? 'Firefox' : /Chrome\//.test(ua) ? 'Chrome' : 'Other';
+        const url = new URL(FORM_URL);
+        if (BROWSER_FIELD) url.searchParams.set(BROWSER_FIELD, browser);
+        if (LANGUAGE_FIELD) url.searchParams.set(LANGUAGE_FIELD, navigator.language);
+        const frame = document.createElement('iframe');
+        frame.className = 'survey';
+        frame.src = url.href;
+        frame.title = 'Why did you uninstall PlainSight?';
+        document.getElementById('survey').append(frame);
+        document.getElementById('ask').hidden = false;
+      }
+    </script>
+  </body>
+</html>
